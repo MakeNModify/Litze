@@ -5,7 +5,7 @@
 A free, browser-based tool for creating clean **wiring diagrams** for electronics and PCBs — not a schematic tool, but a visual aid for documenting how things are actually wired.
 
 ![Litze screenshot](docs/screenshot.png)
-<!-- Replace with an actual screenshot or short GIF of the editor in action -->
+[Try it here](https://makenmodify.github.io/Litze/) or see "Quick start" on how to run it locally
 
 ## Workflow
 
